@@ -1,0 +1,11 @@
+crazygl-hero[data-crazygl="local-live-timer"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-wrap { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-label { font-size: 13px; letter-spacing: 0.28em; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-digits { display: inline-flex; align-items: flex-start; gap: 12px; font-variant-numeric: tabular-nums; line-height: 1; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-cell { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 2ch; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-num { letter-spacing: -0.02em; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-unit { font-size: 11px; letter-spacing: 0.24em; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-sep { opacity: 0.45; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-expired { display: none; letter-spacing: -0.02em; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-wrap[data-state="expired"] .crazygl-llt-digits { display: none; }
+crazygl-hero[data-crazygl="local-live-timer"] .crazygl-llt-wrap[data-state="expired"] .crazygl-llt-expired { display: block; }

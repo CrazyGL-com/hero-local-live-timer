@@ -1,0 +1,155 @@
+{
+  "name": "Local Live Timer",
+  "slug": "local-live-timer",
+  "version": 1,
+  "description": "A live countdown to a target date \u2014 DD : HH : MM : SS with tabular numerals, smooth digit flip, and customisable label.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "countdown",
+    "timer",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1780617600000,
+  "poster": "/images/heroes/local-live-timer.png",
+  "install": {
+    "package": "@crazygl/hero-local-live-timer"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": false,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "none"
+    ],
+    "interactivity": "none"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "label",
+            "label": "Top label",
+            "type": "text",
+            "default": "LAUNCHING IN"
+          },
+          {
+            "id": "targetIso",
+            "label": "Target date (ISO)",
+            "type": "text",
+            "default": "2026-12-31T23:59:59Z"
+          },
+          {
+            "id": "expiredLabel",
+            "label": "Expired text",
+            "type": "text",
+            "default": "LIVE NOW"
+          },
+          {
+            "id": "fallbackSeconds",
+            "label": "Fallback seconds (if target empty)",
+            "type": "slider",
+            "default": 86400,
+            "min": 60,
+            "max": 604800,
+            "step": 60,
+            "unit": "s"
+          }
+        ]
+      },
+      {
+        "label": "Display",
+        "fields": [
+          {
+            "id": "showDays",
+            "label": "Show days",
+            "type": "toggle",
+            "default": true
+          },
+          {
+            "id": "showLabels",
+            "label": "Show unit labels",
+            "type": "toggle",
+            "default": true
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Digit colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "labelColor",
+            "label": "Label colour",
+            "type": "color",
+            "default": "#9aa1ad"
+          },
+          {
+            "id": "digitSize",
+            "label": "Digit size",
+            "type": "slider",
+            "default": 120,
+            "min": 28,
+            "max": 240,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "JetBrains Mono"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 700,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}
